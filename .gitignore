@@ -133,3 +133,5 @@ dmypy.json
 tutorials/assets/.DS_Store
 tutorials/datasets/.DS_Store
 examples/.DS_Store
+# R session history
+.Rhistory
