@@ -4,9 +4,28 @@ The first course in data science for psychology and brain-science students (**FD
 
 **Instructors:** Lawrence Cormack <cormack@utexas.edu> | Franco Pestilli <pestilli@utexas.edu>
 
-**Next:** [Foundations of Psychological Data Science II](https://github.com/psychdatascience/FDS-CourseTwo) continues with simulation, regression, machine learning, databases, AI and neural networks.
+**Part of a two-course series:** this course → [Foundations of Psychological Data Science II](https://github.com/psychdatascience/FDS-CourseTwo), which continues with simulation, regression, machine learning, databases, AI and neural networks.
 
 ![YOURLIFE_1](https://user-images.githubusercontent.com/2119795/148850045-ebc1c54e-bf78-4f36-a0fd-adbb0e42fb7b.png)
+
+## What you will be able to do
+
+- work like a data scientist: Jupyter notebooks, the terminal, Git and GitHub;
+- write Python: variables, data types, loops, conditions, functions and modules;
+- read and write data files;
+- compute with NumPy arrays and simulate data;
+- make figures with matplotlib and seaborn;
+- load, clean, reshape and combine data with pandas, including dates and time series.
+
+## Course map
+
+```mermaid
+flowchart LR
+    A[Getting set up<br/>Jupyter, GitHub,<br/>terminal, Git<br/>Tutorials 1-5] --> B[Python basics<br/>reading data, variables,<br/>containers, loops, if-logic<br/>Tutorials 6-10]
+    B --> C[NumPy, plotting<br/>and functions<br/>Tutorials 11-14]
+    C --> D[Working with data<br/>pandas, wrangling,<br/>time series, seaborn<br/>Tutorials 15-22]
+    D --> E[FDS II<br/>simulation, regression,<br/>machine learning, AI,<br/>neural networks]
+```
 
 ---
 
@@ -100,6 +119,12 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 | 20 | [Dates and time series I](tutorials/tu020_TimeSeriesI.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu020_TimeSeriesI.ipynb) |
 | 21 | [Seaborn overview](tutorials/tu021_SeabornIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu021_SeabornIntro.ipynb) |
 | 22 | [Dates and time series II](tutorials/tu022_TimeSeriesII.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu022_TimeSeriesII.ipynb) |
+
+---
+
+## Projects
+
+Students apply what they learn in a [data visualisation project](projects/DataVisualizationProject.md); an [example project](examples/VisualizationProject.ipynb) shows what one can look like.
 
 ---
 
