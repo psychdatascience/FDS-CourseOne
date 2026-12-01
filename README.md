@@ -142,12 +142,11 @@ C. Project-driven data analysis students will complete a series of reports to pr
 
 | file or folder | contents |
 |---|---|
-| [`doc000_TutorialsList.md`](doc000_TutorialsList.md) | the list of tutorials |
-| [`IntroDayOne.md`](IntroDayOne.md) | outline of the first class |
-| [`GitHubCheatSheet_lkc.md`](GitHubCheatSheet_lkc.md), [`GitCheatSheet.pdf`](GitCheatSheet.pdf), [`GitHubIntro.pdf`](GitHubIntro.pdf), [`MakeARepo_IntroToMD.pdf`](MakeARepo_IntroToMD.pdf) | Git and GitHub reference sheets |
-| [`proj00xx_DataVisualizationProject.md`](proj00xx_DataVisualizationProject.md) | the data visualisation project |
-| [`examples/`](examples) | example notebooks: a plotting-function exercise, an exercise for Tutorial 21 and an example visualisation project |
-| [`MonteCarloHistory.ipynb`](MonteCarloHistory.ipynb) | a short history of Monte Carlo simulation |
+| [`TutorialsList.md`](TutorialsList.md) | the list of tutorials |
+| [`cheatsheets/`](cheatsheets) | Git and GitHub reference sheets and handouts |
+| [`projects/`](projects) | the [data visualisation project](projects/DataVisualizationProject.md) |
+| [`examples/`](examples) | example notebooks: a plotting-function exercise, an exercise for Tutorial 21, an example visualisation project, and [a short history of Monte Carlo simulation](examples/MonteCarloHistory.ipynb) |
+| [`course-notes/`](course-notes) | the [outline of the first class](course-notes/IntroDayOne.md) |
 | [`REFERENCES.md`](REFERENCES.md) | sources of the examples, data and code used in the course |
 | [`unused/`](unused) | earlier versions of tutorials, kept for reference |
 
