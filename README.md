@@ -8,6 +8,16 @@ The first course in data science for psychology and brain-science students (**FD
 
 ![YOURLIFE_1](https://user-images.githubusercontent.com/2119795/148850045-ebc1c54e-bf78-4f36-a0fd-adbb0e42fb7b.png)
 
+## Course map
+
+```mermaid
+flowchart LR
+    A[Getting set up<br/>Jupyter, GitHub,<br/>terminal, Git<br/>Tutorials 1-5] --> B[Python basics<br/>reading data, variables,<br/>containers, loops, if-logic<br/>Tutorials 6-10]
+    B --> C[NumPy, plotting<br/>and functions<br/>Tutorials 11-14]
+    C --> D[Working with data<br/>pandas, wrangling,<br/>time series, seaborn<br/>Tutorials 15-22]
+    D --> E[FDS II<br/>simulation, regression,<br/>machine learning, AI,<br/>neural networks]
+```
+
 ---
 
 ## Getting started
