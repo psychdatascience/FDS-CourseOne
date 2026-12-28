@@ -74,51 +74,51 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 
 | # | tutorial | run online |
 |---|---|---|
-| 1 | [Anaconda and Jupyter notebooks](tutorials/tu001_AnacondaAndJupyter.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu001_AnacondaAndJupyter.ipynb) |
-| 2 | [GitHub: overview and making an account](tutorials/tu002_GitHubOverview.md) |  |
-| 3 | [Making a repository; writing Markdown](tutorials/tu003_MakeARepoAndMarkdown.md) |  |
-| 4 | [The terminal and the file system](tutorials/tu004_TerminalAndFileSystem.md) |  |
-| 4 | [Basic shell commands](tutorials/tu004_ShellCommands.md) |  |
-| 4 | [File system exercises](tutorials/tu004_FileSystemExercises.md) |  |
-| 5 | [Git and GitHub from the terminal](tutorials/tu005_GitViaTerminal.md) |  |
-| 5 | [Cloning a repository to your computer](tutorials/tu005_GitClone.md) |  |
-| 5 | [Basic Git exercise: add, commit, push, pull](tutorials/tu005_GitBasicsExercise.md) |  |
-| 5 | [Homework: terminal, Git and GitHub](tutorials/tu005_HW_TerminalGitGitHub.md) |  |
+| 1 | [Anaconda and Jupyter notebooks](tutorials/tu01_AnacondaAndJupyter.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu01_AnacondaAndJupyter.ipynb) |
+| 2 | [GitHub: overview and making an account](tutorials/tu02_GitHubOverview.md) |  |
+| 3 | [Making a repository; writing Markdown](tutorials/tu03_MakeARepoAndMarkdown.md) |  |
+| 4 | [The terminal and the file system](tutorials/tu04_TerminalAndFileSystem.md) |  |
+| 4 | [Basic shell commands](tutorials/tu04_ShellCommands.md) |  |
+| 4 | [File system exercises](tutorials/tu04_FileSystemExercises.md) |  |
+| 5 | [Git and GitHub from the terminal](tutorials/tu05_GitViaTerminal.md) |  |
+| 5 | [Cloning a repository to your computer](tutorials/tu05_GitClone.md) |  |
+| 5 | [Basic Git exercise: add, commit, push, pull](tutorials/tu05_GitBasicsExercise.md) |  |
+| 5 | [In-class exercise: terminal, Git and GitHub](tutorials/tu05_InClass_TerminalGitGitHub.md) |  |
 
 ### Python basics
 
 | # | tutorial | run online |
 |---|---|---|
-| 6 | [Reading and writing data files](tutorials/tu006_ReadingWritingData.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu006_ReadingWritingData.ipynb) |
-| 7 | [Variables and operators](tutorials/tu007_BasicPython.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu007_BasicPython.ipynb) |
-| 8 | [Data types and containers: lists, tuples, dictionaries](tutorials/tu008_DataTypesContainers.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu008_DataTypesContainers.ipynb) |
-| 9 | [Control flow I: loops](tutorials/tu009_ControlFlowLoops.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu009_ControlFlowLoops.ipynb) |
-| 10 | [Control flow II: if-logic](tutorials/tu010_ControlFlowIfLogic.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu010_ControlFlowIfLogic.ipynb) |
+| 6 | [Reading and writing data files](tutorials/tu06_ReadingWritingData.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu06_ReadingWritingData.ipynb) |
+| 7 | [Variables and operators](tutorials/tu07_BasicPython.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu07_BasicPython.ipynb) |
+| 8 | [Data types and containers: lists, tuples, dictionaries](tutorials/tu08_DataTypesContainers.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu08_DataTypesContainers.ipynb) |
+| 9 | [Control flow I: loops](tutorials/tu09_ControlFlowLoops.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu09_ControlFlowLoops.ipynb) |
+| 10 | [Control flow II: if-logic](tutorials/tu10_ControlFlowIfLogic.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu10_ControlFlowIfLogic.ipynb) |
 
 ### NumPy, plotting and functions
 
 | # | tutorial | run online |
 |---|---|---|
-| 11 | [NumPy: numerical operations](tutorials/tu011_NumpyIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu011_NumpyIntro.ipynb) |
-| 11 | [NumPy: loops and logical operators with arrays](tutorials/tu011_NumpyLoopsAndLogic.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu011_NumpyLoopsAndLogic.ipynb) |
-| 12 | [Plotting with matplotlib](tutorials/tu012_MatplotlibIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu012_MatplotlibIntro.ipynb) |
-| 12 | [Review](tutorials/tu012_Review.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu012_Review.ipynb) |
-| 13 | [NumPy: understanding and creating data](tutorials/tu013_NumpyGeneratingData.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu013_NumpyGeneratingData.ipynb) |
-| 14 | [Reusing code with functions](tutorials/tu014_Functions.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu014_Functions.ipynb) |
+| 11 | [NumPy: numerical operations](tutorials/tu11_NumpyIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu11_NumpyIntro.ipynb) |
+| 11 | [NumPy: loops and logical operators with arrays](tutorials/tu11_NumpyLoopsAndLogic.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu11_NumpyLoopsAndLogic.ipynb) |
+| 12 | [Plotting with matplotlib](tutorials/tu12_MatplotlibIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu12_MatplotlibIntro.ipynb) |
+| 12 | [Review](tutorials/tu12_Review.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu12_Review.ipynb) |
+| 13 | [NumPy: understanding and creating data](tutorials/tu13_NumpyGeneratingData.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu13_NumpyGeneratingData.ipynb) |
+| 14 | [Reusing code with functions](tutorials/tu14_Functions.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu14_Functions.ipynb) |
 
 ### Working with data: pandas, wrangling, time series, seaborn
 
 | # | tutorial | run online |
 |---|---|---|
-| 15 | [Pandas I: fundamental objects](tutorials/tu015_PandasIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu015_PandasIntro.ipynb) |
-| 16 | [Data wrangling: making data useful for analysis](tutorials/tu016_DataWrangling.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu016_DataWrangling.ipynb) |
-| 17 | [Automating data wrangling](tutorials/tu017_DataWranglingAutomation.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu017_DataWranglingAutomation.ipynb) |
-| 18 | [Pandas: indexing and advanced data manipulation](tutorials/tu018_PandasIndexingAdvanced.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu018_PandasIndexingAdvanced.ipynb) |
-| 19 | [Writing your own Python modules](tutorials/tu019_PythonModules.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu019_PythonModules.ipynb) |
-| 19 | [Review: loops and indexing with data frames](tutorials/tu019_ReviewIndexingAndLoops.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu019_ReviewIndexingAndLoops.ipynb) |
-| 20 | [Dates and time series I](tutorials/tu020_TimeSeriesI.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu020_TimeSeriesI.ipynb) |
-| 21 | [Seaborn overview](tutorials/tu021_SeabornIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu021_SeabornIntro.ipynb) |
-| 22 | [Dates and time series II](tutorials/tu022_TimeSeriesII.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu022_TimeSeriesII.ipynb) |
+| 15 | [Pandas I: fundamental objects](tutorials/tu15_PandasIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu15_PandasIntro.ipynb) |
+| 16 | [Data wrangling: making data useful for analysis](tutorials/tu16_DataWrangling.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu16_DataWrangling.ipynb) |
+| 17 | [Automating data wrangling](tutorials/tu17_DataWranglingAutomation.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu17_DataWranglingAutomation.ipynb) |
+| 18 | [Pandas: indexing and advanced data manipulation](tutorials/tu18_PandasIndexingAdvanced.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu18_PandasIndexingAdvanced.ipynb) |
+| 19 | [Writing your own Python modules](tutorials/tu19_PythonModules.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu19_PythonModules.ipynb) |
+| 19 | [Review: loops and indexing with data frames](tutorials/tu19_ReviewIndexingAndLoops.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu19_ReviewIndexingAndLoops.ipynb) |
+| 20 | [Dates and time series I](tutorials/tu20_TimeSeriesI.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu20_TimeSeriesI.ipynb) |
+| 21 | [Seaborn overview](tutorials/tu21_SeabornIntro.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu21_SeabornIntro.ipynb) |
+| 22 | [Dates and time series II](tutorials/tu22_TimeSeriesII.ipynb) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/psychdatascience/FDS-CourseOne/blob/main/tutorials/tu22_TimeSeriesII.ipynb) |
 
 ---
 

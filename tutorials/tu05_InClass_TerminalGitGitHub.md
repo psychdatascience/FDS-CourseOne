@@ -1,12 +1,12 @@
 ---
 
-## **Homework on the Terminal, Git, and GitHub**
+## **In-Class Exercise on the Terminal, Git, and GitHub**
 
 ### Objective: Cover the basics of using GitHub, git (from the terminal), and keeping a repo synched.
 
 ---
 
-### **The Homework:**
+### **The Exercise:**
 Let's go through the whole basic workflow for maintaining a repo. Try to do this with as little help as possible (of course you can peek at a cheat sheet if you need to). 
 
 Note: we're making some "junk" repos while we learn. You can delete them once they've been checked so they don't clutter up your GitHub world.
@@ -16,7 +16,7 @@ Note: we're making some "junk" repos while we learn. You can delete them once th
 ### 1. Make a new repo on GitHub
 Try to do it without peeking at help. You've got this!
 
-* make a new repo on GitHub. Call it [your name/nickname]GitHomework or similar.
+* make a new repo on GitHub. Call it [your name/nickname]GitExercise or similar.
   - use the MIT license
   - add a README
   - keep it public 
