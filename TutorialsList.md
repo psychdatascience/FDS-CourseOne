@@ -13,7 +13,7 @@ All tutorials are in the [`tutorials/`](tutorials) folder.
 | 5 | Git and GitHub from the terminal | [`tu05_GitViaTerminal.md`](tutorials/tu05_GitViaTerminal.md) |
 | 5 | Cloning a repository to your computer | [`tu05_GitClone.md`](tutorials/tu05_GitClone.md) |
 | 5 | Basic Git exercise: add, commit, push, pull | [`tu05_GitBasicsExercise.md`](tutorials/tu05_GitBasicsExercise.md) |
-| 5 | Homework: terminal, Git and GitHub | [`tu05_InClass_TerminalGitGitHub.md`](tutorials/tu05_InClass_TerminalGitGitHub.md) |
+| 5 | In-class exercise: terminal, Git and GitHub | [`tu05_InClass_TerminalGitGitHub.md`](tutorials/tu05_InClass_TerminalGitGitHub.md) |
 | 6 | Reading and writing data files | [`tu06_ReadingWritingData.ipynb`](tutorials/tu06_ReadingWritingData.ipynb) |
 | 7 | Variables and operators | [`tu07_BasicPython.ipynb`](tutorials/tu07_BasicPython.ipynb) |
 | 8 | Data types and containers: lists, tuples, dictionaries | [`tu08_DataTypesContainers.ipynb`](tutorials/tu08_DataTypesContainers.ipynb) |

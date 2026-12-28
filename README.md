@@ -83,7 +83,7 @@ All tutorials are in the [`tutorials/`](tutorials) folder, together with the `da
 | 5 | [Git and GitHub from the terminal](tutorials/tu05_GitViaTerminal.md) |  |
 | 5 | [Cloning a repository to your computer](tutorials/tu05_GitClone.md) |  |
 | 5 | [Basic Git exercise: add, commit, push, pull](tutorials/tu05_GitBasicsExercise.md) |  |
-| 5 | [Homework: terminal, Git and GitHub](tutorials/tu05_InClass_TerminalGitGitHub.md) |  |
+| 5 | [In-class exercise: terminal, Git and GitHub](tutorials/tu05_InClass_TerminalGitGitHub.md) |  |
 
 ### Python basics
 
