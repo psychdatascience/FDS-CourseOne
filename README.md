@@ -4,7 +4,7 @@ The first course in data science for psychology and brain-science students (**FD
 
 **Instructors:** Lawrence Cormack <cormack@utexas.edu> | Franco Pestilli <pestilli@utexas.edu>
 
-**Part of a two-course series:** this course → [Foundations of Psychological Data Science II](https://github.com/psychdatascience/FDS-CourseTwo), which continues with simulation, regression, machine learning, databases, AI and neural networks.
+**Part of a two-course series:** this course → [Foundations of Psychological Data Science II](https://psychdatascience.github.io/fds2/), which continues with simulation, regression, machine learning, databases, AI and neural networks.
 
 ![YOURLIFE_1](https://user-images.githubusercontent.com/2119795/148850045-ebc1c54e-bf78-4f36-a0fd-adbb0e42fb7b.png)
 
